@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+    *, *:before, *:after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html, body {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: "Fredoka", cursive;
+        background: var(--color-surface);
+    }
+
+}
+
+@theme {
+    /* LIGHT THEME */
+    --color-background: #FFFBEA ;
+    --color-card-background: #FEFCE8;
+    --color-white: #FFFDF6;
+    --color-surface: #F3E5AB0;
+    --color-primary: #FBEC5D;
+    --color-secondary: #FFFF8F;
+    --color-text: #302417;
+    --color-muted: #7A6A55;
+
+    /* DARK THEME */
+    --color-background-dark: #F5FAFF ;
+    --color-card-background-dark: #EFF6EE;
+    --color-surface-dark: #1E293B;
+    --color-primary-dark: #1D4ED8 ;
+    --color-secondary-dark: #3B82F6;
+    --color-secondary-dark2: #60A5FA;
+    --color-text-dark: #00008B;
+    --color-muted-dark: #94A3B8;
+}
+

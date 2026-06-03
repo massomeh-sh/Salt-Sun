@@ -1,0 +1,1 @@
+export type SelectedItem = "CrystalWater" | "Surfing" | "NightLife" | "Nature";
