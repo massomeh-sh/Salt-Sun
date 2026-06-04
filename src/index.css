@@ -25,19 +25,20 @@
     --color-card-background: #FEFCE8;
     --color-white: #FFFDF6;
     --color-surface: #F3E5AB0;
-    --color-primary: #FBEC5D;
+    --color-primary: #F9E310;
     --color-secondary: #FFFF8F;
     --color-text: #302417;
     --color-muted: #7A6A55;
 
     /* DARK THEME */
-    --color-background-dark: #F5FAFF ;
-    --color-card-background-dark: #EFF6EE;
-    --color-surface-dark: #1E293B;
-    --color-primary-dark: #1D4ED8 ;
-    --color-secondary-dark: #3B82F6;
+    --color-background-dark: #0A0f1C ;
+    --color-card-background-dark: #111827;
+    --color-surface-dark: #334155;
+    --color-primary-dark: #0D1324;
+    --color-secondary-dark: #111827;
     --color-secondary-dark2: #60A5FA;
-    --color-text-dark: #00008B;
-    --color-muted-dark: #94A3B8;
+    --color-text-dark: #f7f4e9;
+    --color-color-input: #fefae0;
+    --color-muted-dark:#ccc0b4;
 }
 

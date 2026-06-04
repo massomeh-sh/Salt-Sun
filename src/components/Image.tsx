@@ -1,6 +1,8 @@
 import sea from "../assets/beach-189.jpg"
+import {useTheme} from "../context/ThemeContext.tsx";
 
 function Image(){
+    const {theme} = useTheme();
 
     return(
 
@@ -13,7 +15,7 @@ function Image(){
                 className="w-full h-full object-cover rounded-3xl"
             />
 
-            <div className="absolute top-0 left-0 w-full h-full rounded-3xl bg-gradient-to-r from-white/80 via-transparent to-transparent"/>
+            <div className={`absolute top-0 left-0 w-full h-full rounded-3xl bg-gradient-to-r ${theme === "light" ? "from-white/80" : "from-black/80"} via-transparent to-transparent`}/>
 
         </div>
 

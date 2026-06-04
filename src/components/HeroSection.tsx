@@ -23,14 +23,13 @@ function HeroSection(): JSX.Element {
 
             <div className="flex flex-col gap-4 mt-6 md:mt-0">
 
-                <h1 className={`text-[22px] sm:text-[28px] md:text-[34px] lg:text-[40px] font-semibold ${theme==="light" ? "text-text":"text-text-dark"}`}>
+                <h1 className={`text-[22px] sm:text-[28px] md:text-[34px] lg:text-[40px] font-semibold ${theme === "light" ? "text-text" : "text-text-dark"} `}>
 
-                    Where Your Next Adventure Begins 🏖️
+                    Where Your Next Adventure <span className="text-primary">Begins</span> 🏖️
 
                 </h1>
 
-                <h3 className="text-[12px] sm:text-[14px] md:text-[15px] lg:text-[17px] max-w-[650px] text-text">
-
+                <h3 className={`text-[12px] sm:text-[14px] md:text-[15px] lg:text-[17px] max-w-[650px] ${theme === "light" ? "text-text" : "text-muted-dark"}`}>
                     Discover beautiful beaches,
                     crystal waters,
                     and unforgettable destinations.
@@ -42,7 +41,7 @@ function HeroSection(): JSX.Element {
 
 
             <div className="flex flex-col mt-8">
-                <h2 className={`text-[18px] md:text-[22px] font-medium ${theme==="light" ? "text-text":"text-text-dark"}`}>
+                <h2 className={`text-[18px] md:text-[22px] font-medium ${theme === "light" ? "text-text" : "text-text-dark"}`}>
 
                     Features
 
@@ -51,15 +50,14 @@ function HeroSection(): JSX.Element {
 
                 <menu className="grid grid-cols-2 gap-3 md:flex md:flex-wrap mt-4">
 
-                    {features.map((feature)=>
+                    {features.map((feature) =>
 
                         <BeachFeatures
                             key={feature.id}
-                            isActive={isSelected===feature.title}
+                            isActive={isSelected === feature.title}
                             onClick={toggleSelected}
                             {...feature}
                         />
-
                     )}
 
                 </menu>
@@ -67,7 +65,8 @@ function HeroSection(): JSX.Element {
 
                 {isSelected ? (
 
-                    <div className={`mt-6 grid grid-cols-[max-content_1fr] gap-4 rounded-3xl px-5 py-5 shadow-sm ${theme==="light" ? "bg-card-background" : "bg-card-background-dark"}`}>
+                    <div
+                        className={`mt-6 grid grid-cols-[max-content_1fr] gap-4 rounded-3xl px-5 py-5 shadow-sm ${theme === "light" ? "bg-card-background" : "bg-surface-dark"}`}>
 
                         <div className="flex items-center">
 
@@ -79,9 +78,9 @@ function HeroSection(): JSX.Element {
                         </div>
 
 
-                        <div>
+                        <div className={`${theme === "dark" ? "text-muted-dark" : ""}`}>
 
-                            <h3 className="text-[16px] font-semibold">
+                            <h3 className={`text-[16px] font-semibold`}>
 
                                 {descriptions[isSelected as keyof typeof descriptions]?.title}
 
@@ -98,9 +97,9 @@ function HeroSection(): JSX.Element {
 
                     </div>
 
-                ):(
+                ) : (
 
-                    <p className="mt-8 text-muted text-[12px]">
+                    <p className="mt-8 text-muted-dark text-[12px]">
 
                         Click the buttons for more information
 

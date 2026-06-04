@@ -17,9 +17,8 @@ function BeachFeatures({title, icon, onClick, isActive}: BeachFeaturesProps): JS
 
                     onClick={() => onClick(title)}
 
-                    className={`flex justify-center items-center rounded-3xl px-4 py-3 w-full shadow-lg cursor-pointer ${isActive ? theme === "dark" ? "bg-primary-dark" : "bg-primary" : "bg-white"}`}>
-
-                  <span className={`text-[12px] md:text-[14px] ${theme === "light" ? "text-text" : "text-text-dark"}`}>
+                    className={`flex justify-center items-center rounded-3xl px-4 py-3 w-full shadow-lg cursor-pointer ${isActive ? "bg-primary" : theme === "light" ? "bg-white" : "bg-surface-dark"}`}>
+                  <span className={`text-[14px] md:text-[14px] ${theme === "light" ? "text-text" : "dark"} font-[500]`}>
 
                   {icon} {title}
 
